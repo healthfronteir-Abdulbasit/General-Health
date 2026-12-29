@@ -1,6 +1,6 @@
-# Health Frontier – Health Calculators & Wellness Resources
+# Health Fronteir – Health Calculators & Wellness Resources
 
-Health Frontier is a digital health platform dedicated to making health information, interactive health calculators, and wellness resources accessible to everyone.
+Health Fronteir is a digital health platform dedicated to making health information, interactive health calculators, and wellness resources accessible to everyone.
 
 Our mission is to empower individuals to make informed decisions about their health and everyday well-being.
 
@@ -32,7 +32,7 @@ Discover informative health articles covering a wide range of topics, including:
 
 Explore interactive health tools, calculators, and educational articles on our official website.
 
-[Health Frontier – Health Tools and Wellness Resources](https://healthfronteir.com/)
+[Health Fronteir – Health Tools and Wellness Resources](https://healthfronteir.com/)
 
 ## Our Mission
 
